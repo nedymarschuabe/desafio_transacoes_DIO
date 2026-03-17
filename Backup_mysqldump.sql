@@ -1,0 +1,1 @@
+mysqldump -u root -p ecommerce > ecommerce_backup.sql

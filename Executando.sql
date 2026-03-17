@@ -1,0 +1,1 @@
+CALL criar_pedido('Maria Souza', 'maria@email.com', 500.00);

@@ -1,0 +1,1 @@
+mysqldump -u root -p --routines --events --triggers ecommerce > ecommerce_completo.sql
